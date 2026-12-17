@@ -804,6 +804,12 @@
           Perhatian: File skrip untuk modul <strong>${escapeHtml(modId)}</strong> belum ditemukan di repositori. Pastikan file modul sudah diunggah agar soal dapat dimuat.
         </div>`;
       }
+      if (plugin && plugin.instructionImage) {
+        const subFolder = modId === "TIU" ? "tiu" : (modId === "SPM" ? "spm" : "");
+        const instSrc = resolveImg(plugin.instructionImage, subFolder);
+        const instFallback = `images/${plugin.instructionImage}`;
+        html = `<img src="${escapeHtml(instSrc)}" alt="Petunjuk ${escapeHtml(modId)}" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='${escapeHtml(instFallback)}';}else{this.style.display='none';}" class="w-full max-w-2xl mx-auto mb-4 rounded-xl border border-[#c6dad0] bg-white p-2" />` + html;
+      }
       document.getElementById("instBody").innerHTML = html;
 
       // Khusus Kraepelin: 3 latihan wajib sebelum mulai
@@ -1148,6 +1154,8 @@
       const currentAns = draft.answers[draft.qIdx] || "";
       const primarySrc = q.image ? resolveImg(q.image, subFolder) : "";
       const fallbackSrc = q.image ? `images/${q.image}` : "";
+      const opsiSrc = q.optionsImage ? resolveImg(q.optionsImage, subFolder) : "";
+      const opsiFallback = q.optionsImage ? `images/${q.optionsImage}` : "";
 
       document.getElementById("runtimeProgressText").textContent = `Soal ${draft.qIdx + 1} dari ${questions.length}`;
 
@@ -1204,6 +1212,17 @@
                 alt="Soal ${draft.qIdx + 1}"
                 onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='${escapeHtml(fallbackSrc)}';}else{this.style.display='none';}"
                 class="max-h-[420px] w-auto object-contain rounded bg-white"
+              />
+            </div>
+          ` : ""}
+          ${opsiSrc ? `
+            <div class="bg-[#f6faf8] border border-[#c6dad0] rounded-xl p-3 mb-4 flex flex-col items-center justify-center">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-[#4b6358] mb-2">Pilihan Jawaban</div>
+              <img
+                src="${escapeHtml(opsiSrc)}"
+                alt="Pilihan Soal ${draft.qIdx + 1}"
+                onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='${escapeHtml(opsiFallback)}';}else{this.style.display='none';}"
+                class="w-full max-h-[220px] object-contain rounded bg-white"
               />
             </div>
           ` : ""}
