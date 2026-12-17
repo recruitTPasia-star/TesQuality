@@ -4,7 +4,7 @@
 // Tanpa modul C4; mengikuti pola konfigurasi Portal Mekanik
 // ============================================================================
 window.PORTAL_CONFIG = {
-  APP_TITLE: "Portal Asesmen Terpadu — Kandidat Quality Control",
+  APP_TITLE: "Portal Asesmen Terpadu",
   COMPANY_NAME: "HR Assessment Center",
 
   // Ganti dengan Web App URL (/exec) hasil Deploy Code_QC.js di Google Sheets DB_Asesmen_QC
@@ -21,7 +21,7 @@ window.PORTAL_CONFIG = {
   MODULE_LIST: ["SET", "SPM", "TIU", "DISC", "KRAEPELIN", "PAPI"],
 
   // Pengaturan Keamanan & Anti-Cheat Global
-  MAX_STRIKES: 3,
+  MAX_STRIKES: 10,
   TRANSITION_GRACE_MS: 3500,
 
   // Metadata & Durasi Kalibrasi per Modul
@@ -29,7 +29,7 @@ window.PORTAL_CONFIG = {
     SET: {
       code: "SET",
       badge: "Klerikal & Hitung Cepat",
-      title: "SET Test (Hitung Cepat Klerikal)",
+      title: "SET Test",
       subtitle: "90 Soal Hitung Cepat (5 Menit)",
       type: "set-input",
       durationSec: 5 * 60, // 5 menit (300 detik)
@@ -85,7 +85,7 @@ window.PORTAL_CONFIG = {
     KRAEPELIN: {
       code: "KRAEPELIN",
       badge: "Kecepatan & Ketahanan",
-      title: "Tes Kraepelin (50 Lajur Standar Baku)",
+      title: "Tes Kraepelin",
       subtitle: "50 Lajur × 28 Angka (15 Detik / Lajur)",
       type: "kraepelin-grid",
       totalCols: 50,
@@ -102,7 +102,7 @@ window.PORTAL_CONFIG = {
     PAPI: {
       code: "PAPI",
       badge: "Inventori Kerja",
-      title: "PAPI Kostick (Inventori Kepribadian Kerja)",
+      title: "PAPI Kostick",
       subtitle: "90 Pasang Pernyataan A / B (15 Menit)",
       type: "papi-ab",
       durationSec: 15 * 60, // 15 menit (900 detik)
