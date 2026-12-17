@@ -1,0 +1,87 @@
+<style id="qc-dark-green-theme">
+  :root {
+    --primary: #064e3b;        /* Deep Forest Green */
+    --primary-hover: #065f46;  /* Dark Emerald */
+    --primary-light: #047857;  /* Emerald Accent */
+    --accent: #10b981;         /* Highlight Mint/Emerald */
+    --bg: #eef5f1;             /* Soft Sage Background */
+    --card: #ffffff;
+    --text: #0f241c;           /* Deep Pine Ink */
+    --muted: #4b6358;
+    --border: #c6dad0;
+    --success: #15803d;
+    --success-bg: #dcfce7;
+    --danger: #dc2626;
+  }
+
+  /* Header / Topbar Gradasi Hijau Gelap */
+  .topbar, header {
+    background: linear-gradient(135deg, #022c22 0%, #064e3b 55%, #065f46 100%) !important;
+    border-bottom: 2px solid #047857;
+  }
+
+  /* Pill Token & Progres di Topbar */
+  .timer-badge {
+    background: #022c22 !important;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: #ecfdf5 !important;
+  }
+  #topTokenBadge {
+    background: rgba(16, 185, 129, 0.2) !important;
+    border: 1px solid #34d399 !important;
+    color: #d1fae5 !important;
+  }
+  #progressBadge {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border: 1px solid rgba(255, 255, 255, 0.28) !important;
+    color: #ffffff !important;
+  }
+
+  /* Tombol Utama & Hover */
+  .btn:not(.btn-outline):not(.btn-danger):not(.btn-success) {
+    background: var(--primary) !important;
+    color: #ffffff !important;
+  }
+  .btn:not(.btn-outline):not(.btn-danger):not(.btn-success):hover:not(:disabled) {
+    background: var(--primary-hover) !important;
+  }
+
+  /* Kartu Modul, Hover, & Status Aktif */
+  .module-card:hover:not(.done),
+  .module-card.selected {
+    border-color: var(--primary-light) !important;
+    background: #ecfdf5 !important;
+    box-shadow: 0 3px 10px rgba(6, 78, 59, 0.14);
+  }
+  .module-card.done {
+    background: #f4faf6 !important;
+    border-color: #6ee7b7 !important;
+  }
+
+  /* Opsi Pilihan Jawaban & Grid Navigasi Soal */
+  .opt-btn:hover {
+    border-color: var(--primary-light) !important;
+    background: #ecfdf5 !important;
+  }
+  .opt-btn.selected {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #ffffff !important;
+  }
+  .grid-item.current {
+    outline: 2px solid var(--primary) !important;
+    border-color: var(--primary) !important;
+  }
+  .grid-item.answered {
+    background: #d1fae5 !important;
+    border-color: #059669 !important;
+    color: #064e3b !important;
+  }
+
+  /* Fokus Input Form */
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #059669 !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18) !important;
+  }
+</style>
