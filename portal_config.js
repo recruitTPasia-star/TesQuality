@@ -8,7 +8,7 @@ window.PORTAL_CONFIG = {
   COMPANY_NAME: "HR Assessment Center",
 
   // Ganti dengan Web App URL (/exec) hasil Deploy Code_QC.js di Google Sheets DB_Asesmen_QC
-  WEBHOOK_URL: "PASTE_WEB_APP_URL_APPS_SCRIPT_QC_DI_SINI",
+  WEBHOOK_URL: "https://script.google.com/macros/s/AKfycbyyiMTdA_g_2oldzp-p9BOjJQwaz9PZfWuV69J3o3-0TGF54w68_TeF5rqqOKYtA5QDlA/exec",
 
   // Kunci sesi unik di localStorage agar tidak bentrok dengan portal role lain
   STORAGE_KEY: "portal_qc_6tes_session_v1",
