@@ -47,12 +47,12 @@ const MODUL_SPM = {
     { no: 24, code: "B12", q: "Soal B12: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_b12.png", options: ["1","2","3","4","5","6"], key: null },
 
     // ================= SET C (C1 - C6: 6 Pilihan 1-6 | C7 - C12: 8 Pilihan 1-8) =================
-    { no: 25, code: "C1",  q: "Soal C1: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c1.png",  options: ["1","2","3","4","5","6"], key: null },
-    { no: 26, code: "C2",  q: "Soal C2: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c2.png",  options: ["1","2","3","4","5","6"], key: null },
-    { no: 27, code: "C3",  q: "Soal C3: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c3.png",  options: ["1","2","3","4","5","6"], key: null },
-    { no: 28, code: "C4",  q: "Soal C4: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c4.png",  options: ["1","2","3","4","5","6"], key: null },
-    { no: 29, code: "C5",  q: "Soal C5: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c5.png",  options: ["1","2","3","4","5","6"], key: null },
-    { no: 30, code: "C6",  q: "Soal C6: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c6.png",  options: ["1","2","3","4","5","6"], key: null },
+    { no: 25, code: "C1",  q: "Soal C1: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c1.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
+    { no: 26, code: "C2",  q: "Soal C2: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c2.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
+    { no: 27, code: "C3",  q: "Soal C3: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c3.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
+    { no: 28, code: "C4",  q: "Soal C4: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c4.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
+    { no: 29, code: "C5",  q: "Soal C5: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c5.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
+    { no: 30, code: "C6",  q: "Soal C6: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c6.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
     { no: 31, code: "C7",  q: "Soal C7: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c7.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
     { no: 32, code: "C8",  q: "Soal C8: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c8.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
     { no: 33, code: "C9",  q: "Soal C9: Pilih nomor potongan gambar yang paling tepat untuk melengkapi bagian yang berlubang.", image: "spm_c9.png",  options: ["1","2","3","4","5","6","7","8"], key: null },
